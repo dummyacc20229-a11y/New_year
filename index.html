@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>27 Reasons</title>
+<meta name="claude:search" content="A romantic letter page listing 27 reasons to give love a chance, ending with a yes or no question. Deep plum, blush and gold with serif type.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<header class="scene" data-id="intro">
+<h1>A little something for you, beautiful… ❤️</h1>
+<p>I’ve been meaning to tell you a few things.</p>
+<p>Sometimes, people come into our lives and gradually become more special than we initially imagined. And you, honestly, have become one of those people to me.</p>
+<p>So, before we get too far into 2027, I thought I’d share 27 reasons why I hope you’ll consider giving us a chance.</p>
+<a class="go" href="#reasons">▶ Play our story</a>
+</header>
+
+<ol id="reasons"></ol>
+
+<section class="scene" data-id="final">
+<h2>AS WE BEGIN 2027...</h2>
+<p>I honestly don’t know how you see me or what you’ve imagined could happen between us, but I hope you understand that my feelings and intentions towards you are genuine.</p>
+<p>I’m grateful that our paths crossed, and I’m even more grateful for the friendship we’ve developed.</p>
+<p>I wouldn’t want to jeopardise that by making you feel pressured or obligated to feel the same way I do.</p>
+<p>But if there’s one thing I’d love to carry into 2027, it’s the possibility of us becoming something more.</p>
+<p>I want more conversations, more laughter, more beautiful memories, more reasons to appreciate you, and hopefully, more opportunities to show you just how special you are to me.</p>
+<p>I can’t promise that we’ll never have disagreements or difficult moments, but I can promise that I won’t intentionally take your feelings for granted. I’ll always want us to communicate, understand each other and treat what we’re building with care.</p>
+<p>And if you decide to give me that chance, I hope we can look back someday and smile at how something that started as a beautiful friendship became one of the most beautiful things to happen to us.</p>
+
+</section>
+
+<section class="scene" data-id="question" id="ask" aria-live="polite">
+<div id="q">
+<h2>The big question ❤️</h2>
+<p>So, beautiful, what do you say?</p>
+<p><strong>Can we make 2027 our year of discovering what WE could become?</strong></p>
+<p id="tease" role="status"></p>
+<div class="row"><button class="yes" data-a="y">YES ❤️</button><button data-a="n">NO 🥺</button></div>
+</div>
+<div id="y" hidden>
+<h2>OFFICIALLY MY FAVOURITE YES OF 2027!</h2>
+<p>I was really hoping you’d say yes. 🥹❤️</p>
+<p>I can’t wait to discover what beautiful things 2027 has in store for us.</p>
+<p>Here’s to more laughter, more memories, more affection and hopefully, a beautiful journey together.</p>
+<p>Here’s to us, beautiful. ❤️🥂</p>
+</div>
+<div id="n" hidden>
+<p>That’s okay, beautiful. ❤️ Thank you for taking the time to listen to everything I wanted to say. Your happiness matters too, and I genuinely appreciate you.</p>
+</div>
+<button id="back" hidden>Go back</button>
+</section>
+</main>
+<div id="art" aria-hidden="true"></div>
+<canvas id="party" aria-hidden="true"></canvas>
+<div id="fx" aria-hidden="true"></div>
+<nav id="player" aria-label="Story controls" hidden>
+<progress id="bar" max="27" value="0" aria-label="Reasons progress"></progress>
+<p id="where" aria-live="polite"></p>
+<div><button id="prev">Previous</button><button id="play">Play</button><button id="replay">Replay</button><button id="next">Next</button><button id="music" aria-pressed="false">Music</button></div>
+</nav>
+<script src="script.js"></script>
+<script src="scenery.js"></script>
+</body>
+</html>
